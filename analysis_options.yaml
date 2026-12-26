@@ -1,0 +1,8 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Treat the things a reviewer would call a mistake as hard errors.
+    unused_import: error
+    unused_local_variable: error
+    dead_code: error
